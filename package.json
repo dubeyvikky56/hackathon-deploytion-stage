@@ -10,9 +10,12 @@
         "@uiw/react-tag": "^4.6.10",
         "@yaireo/tagify": "^4.35.6",
         "aos": "^2.3.4",
+        "audit": "^0.0.6",
         "autoprefixer": "^10.4.22",
         "axios": "^1.13.2",
+        "fix": "^0.0.3",
         "google-maps-react": "^2.0.6",
+        "npm": "^11.6.4",
         "react": "^16.13.1",
         "react-dom": "^16.13.1",
         "react-flash-message": "^1.0.3",
@@ -26,7 +29,8 @@
         "redux": "^4.0.5",
         "secure-ls": "^2.0.0",
         "slick-carousel": "^1.8.1",
-        "tailwindcss": "^4.1.17"
+        "tailwindcss": "^4.1.17",
+        "uninstall": "^0.0.0"
     },
     "devDependencies": {
         "@fullhuman/postcss-purgecss": "^7.0.2",
